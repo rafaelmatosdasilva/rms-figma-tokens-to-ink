@@ -1,0 +1,11 @@
+name: An idea or feedback
+description: You'd like it to do something new, or to work differently.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or feedback
+      description: What you were trying to do, and what would have helped.
+    validations:
+      required: true

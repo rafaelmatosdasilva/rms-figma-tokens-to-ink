@@ -69,7 +69,9 @@ The design system (theme, shared UI and the build tools) comes from
 
 ## Contact
 
-Feedback and ideas are welcome:
+Feedback and ideas are welcome. The best place is an issue: [open one](https://github.com/rafaelmatosdasilva/rms-figma-tokens-to-ink/issues/new/choose) for something that broke or an idea, and every issue gets an answer within a week. Pull requests aren't accepted ([Contributing](.github/CONTRIBUTING.md)).
+
+Or write directly:
 
 - Email — [hello@rafaelmatosdasilva.com](mailto:hello@rafaelmatosdasilva.com)
 - LinkedIn — [rafaelmatosdasilva](https://www.linkedin.com/in/rafaelmatosdasilva/)
