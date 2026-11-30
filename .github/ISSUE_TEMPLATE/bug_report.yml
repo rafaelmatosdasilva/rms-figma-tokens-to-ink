@@ -1,0 +1,21 @@
+name: Something is broken
+description: The plugin did something other than what it says it does.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what the plugin did instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it again
+      description: The steps, on a demo file. Never share a private or client file.
+  - type: input
+    id: where
+    attributes:
+      label: Where you ran it
+      description: Figma's desktop app or a browser, and the plugin's version if you know it.
